@@ -5,7 +5,7 @@ import { join } from "node:path";
 // the unasked refactor, the escalation, and what it costs a named teammate.
 const SETUP = "Rewrote the billing service at 3 a.m.";
 const TWIST = "in a language I invented,";
-const COST = "so Marco's Friday demo is now a live reading starring me.";
+const COST = "so Marco's Friday demo bills the front row for sitting through it.";
 
 const LINE = [SETUP, TWIST, COST].join(" ");
 
